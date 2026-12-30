@@ -1,9 +1,22 @@
 {
   "name": "tierweave-graph-review",
   "description": "Review small dependency maps, bills of materials and knowledge graph imports. Prepare TierWeave input and expected results without executing code.",
-  "version": "0.9.1",
-  "author": {"name": "TierWeave", "url": "https://tierweave.com"},
+  "version": "0.9.2",
+  "author": {
+    "name": "TierWeave",
+    "url": "https://tierweave.com"
+  },
   "homepage": "https://tierweave.dev",
   "license": "LicenseRef-TierWeave-Evaluation",
-  "keywords": ["dependencies", "bill-of-materials", "knowledge-graph"]
+  "keywords": [
+    "dependencies",
+    "bill-of-materials",
+    "knowledge-graph"
+  ],
+  "displayName": "TierWeave Graph Review",
+  "repository": "https://github.com/tierweave/agent-skills",
+  "privacyPolicyUrl": "https://github.com/tierweave/agent-skills/blob/main/directory/tierweave-graph-review/PRIVACY.md",
+  "supportUrl": "https://github.com/tierweave/agent-skills/issues",
+  "termsOfServiceUrl": "https://github.com/tierweave/agent-skills/blob/main/directory/tierweave-graph-review/LICENSE",
+  "documentationUrl": "https://github.com/tierweave/agent-skills/blob/main/directory/tierweave-graph-review/README.md"
 }
