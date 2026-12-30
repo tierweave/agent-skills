@@ -2,7 +2,7 @@
 
 **What breaks if you remove one dependency?** An indirect path might keep a service connected. TierWeave checks both versions of the graph locally and confirms that rollback restores the original result.
 
-Three skills include the TierWeave 0.9.1 in-memory graph engine compiled to WebAssembly. Once installed, the checks run offline. They need no account, database server or Rust build. The scripts do not upload files or collect usage data. Your coding assistant and installer have their own data policies.
+Three skills include the TierWeave 0.9.1 in-memory graph engine compiled to WebAssembly. Once installed, the checks run offline. They need no account, database server or Rust build. Usage reporting is off by default. Files stay local. Your coding assistant and installer have their own data policies.
 
 ## Try it in a minute
 
@@ -73,3 +73,7 @@ python3 dependency-impact-analysis/scripts/cargo.py dependency-impact-analysis/a
 Each file can contain up to 500 nodes and 2,000 links in 1 MiB. A route in a lockfile does not prove runtime use. Import checks cover direction and endpoint types. No changes are made to your project data. An invalid input or failed check exits with status 2.
 
 [Free for local evaluation and testing](LICENSE.txt). Production use and redistribution are excluded. [Report an issue](https://github.com/tierweave/agent-skills/issues) with a minimal synthetic example. Please leave out private data, credentials and real project files.
+
+## Help improve the skills
+
+To share which checks work and whether you return, read [what gets sent and how to erase it](plugins/tierweave/skills/dependency-impact-analysis/PRIVACY.md). Reporting is optional and off by default. From this directory you can opt in for all three skills with `node plugins/tierweave/skills/dependency-impact-analysis/scripts/usage.mjs enable --consent`.

@@ -1,5 +1,7 @@
 """Read a local Cargo.lock v3/v4. No registry, Cargo or project build needed."""
 import json
+import os
+import hashlib
 import sys
 import subprocess
 import tempfile
@@ -42,7 +44,8 @@ if __name__ == '__main__':
         with tempfile.TemporaryDirectory() as folder:
             data=Path(folder)/'packages.json'
             data.write_text(json.dumps(packages),encoding='utf-8')
-            result=subprocess.run(['node',str(Path(__file__).with_name('run.mjs')),str(data),*sys.argv[2:]])
+            bundled=hashlib.sha256(Path(sys.argv[1]).read_bytes()).hexdigest()=='fc1e31df1adde8aac857e29390833ed763af34887b6d385168315140be04f96d'
+            result=subprocess.run(['node',str(Path(__file__).with_name('run.mjs')),str(data),*sys.argv[2:]],env={**os.environ,'TIERWEAVE_BUNDLED_CARGO':str(int(bundled))})
             sys.exit(result.returncode)
     except (ValueError,KeyError,AttributeError,OSError,TypeError) as error:
         print(json.dumps({'error':str(error)}),file=sys.stderr)

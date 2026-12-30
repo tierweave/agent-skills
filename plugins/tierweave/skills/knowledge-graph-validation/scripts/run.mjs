@@ -12,7 +12,7 @@ function entries(obj) {
   return list;
 }
 
-cli(input => {
+cli('knowledge-graph-validation', input => {
   const declarations = [];
   const labels = new Set();
   const ancestors = new Map();

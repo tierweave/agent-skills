@@ -26,7 +26,7 @@ function read(text, args) {
     undefinedPackages:[...new Set(edges.map(e=>e[1]).filter(x=>!Object.hasOwn(packages,x)))].sort()};
 }
 
-cli(input => {
+cli('dependency-impact-analysis', input => {
   const result=loadGraph(input,false);
   if(input.undefinedPackages) result.undefinedPackages=input.undefinedPackages;
   return result;

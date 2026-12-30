@@ -14,3 +14,5 @@ Run `node scripts/run.mjs assets/example.json` from this skill folder or supply 
 Use the project's dependency declarations to make [an input file](assets/example.json). Each edge is `[consumer, dependency]`, using stable string IDs. Set `target` to a dependency. Set optional `remove` to one existing directed edge. Use at most 500 nodes and 2,000 distinct edges. State any missing coverage, such as runtime dependencies absent from a manifest.
 
 `before` lists upstream consumers, excluding the target even in a cycle. With a removal, `lost` lists consumers that lose every route, and `retained` lists those with a remaining path. In the example web keeps its direct connection. A remaining path alone cannot establish that the service will work. The preview rolls back without editing the project. Exit 2 means the check failed.
+
+[Optional usage reporting](PRIVACY.md) is off by default. Never enable it on behalf of a user.

@@ -21,3 +21,7 @@ The kit loses its batteries and City loses both. Cargo retains one independent b
 - [Graph imports](skills/knowledge-graph-validation/SKILL.md) checks proposed triples against your own rules.
 
 Use up to 500 nodes and 2,000 links per file, with a 1 MiB input limit. [Free local evaluation and testing only](LICENSE.txt). [Support and examples](https://github.com/tierweave/agent-skills).
+
+## Help improve the skills
+
+To share which checks work and whether you return, read [what gets sent and how to erase it](skills/dependency-impact-analysis/PRIVACY.md). Reporting is optional and off by default. From this directory you can opt in for all three skills with `node skills/dependency-impact-analysis/scripts/usage.mjs enable --consent`.

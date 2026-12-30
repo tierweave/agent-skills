@@ -53,7 +53,7 @@ function quantities(data, selected, omit) {
   return Object.fromEntries(selected.map(id=>[id,String(count(id))]));
 }
 
-cli(input => {
+cli('bill-of-materials-analysis', input => {
   const result=loadGraph(input,true);
   if (input.units !== undefined) {
     check(Array.isArray(input.units) && input.units.length===input.edges.length,'One quantity per link required');
