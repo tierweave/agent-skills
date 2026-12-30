@@ -1,0 +1,5 @@
+{
+  "edges": [["City","Winter kit"], ["Cargo","Winter kit"], ["Winter kit","B48"], ["Cargo","B48"], ["Road","Bell"]],
+  "target": "B48",
+  "remove": ["Winter kit","B48"]
+}

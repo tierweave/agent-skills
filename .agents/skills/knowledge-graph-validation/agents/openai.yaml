@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graph Import Check"
+  short_description: "Check typed graph relationships before import"
+  default_prompt: "Use $knowledge-graph-validation to validate this batch of triples against our schema."

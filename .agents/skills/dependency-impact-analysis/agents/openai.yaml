@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dependency Impact"
+  short_description: "Trace consumers and test a dependency removal"
+  default_prompt: "Use $dependency-impact-analysis to find which services still depend on the target after this edit."

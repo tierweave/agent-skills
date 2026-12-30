@@ -1,0 +1,15 @@
+TierWeave evaluation licence
+Version 0.9.1
+
+You may download, install and run this release free of charge for local
+evaluation and testing, including tests run by a coding agent on your behalf.
+You may make the local copies needed for these purposes. Keep the licence
+and notices with those copies.
+
+This licence does not permit production use, redistribution or offering
+the software as a service. It grants no rights to the private database
+source code. All other rights are reserved.
+
+Third-party components retain their own licences. See the accompanying
+notices. Nothing here limits rights granted directly under those licences
+or rights that cannot be excluded by law.

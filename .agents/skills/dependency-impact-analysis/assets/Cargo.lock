@@ -1,0 +1,21 @@
+# Synthetic dependency graph for local evaluation.
+version = 4
+
+[[package]]
+name = "web"
+version = "1.0.0"
+dependencies = ["orders", "storage"]
+
+[[package]]
+name = "orders"
+version = "1.0.0"
+dependencies = ["storage"]
+
+[[package]]
+name = "storage"
+version = "1.0.0"
+
+[[package]]
+name = "billing"
+version = "1.0.0"
+dependencies = ["orders"]

@@ -1,0 +1,5 @@
+{
+  "edges": [["web","orders"], ["orders","database"], ["web","database"], ["billing","orders"], ["audit","logs"]],
+  "target": "database",
+  "remove": ["orders","database"]
+}

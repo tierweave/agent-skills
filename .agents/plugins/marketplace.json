@@ -1,0 +1,20 @@
+{
+  "name": "tierweave-tools",
+  "interface": {
+    "displayName": "TierWeave tools"
+  },
+  "plugins": [
+    {
+      "name": "tierweave",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tierweave"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

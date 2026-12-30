@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="32" height="32" role="img" aria-label="TierWeave favicon">
+  <title>TierWeave</title>
+  <!-- Obsidian tile snapped to 16x16 integer grid -->
+  <rect x="0" y="0" width="16" height="16" rx="3" fill="#0B0E13" />
+  <!-- Three bold horizontal tiers snapped to integer rows (y=3, y=7, y=11; height=2) -->
+  <rect x="2" y="3" width="6" height="2" rx="1" fill="#F1F3F6" />
+  <rect x="12" y="3" width="2" height="2" rx="1" fill="#F1F3F6" />
+  <rect x="2" y="7" width="12" height="2" rx="1" fill="#F1F3F6" />
+  <rect x="2" y="11" width="2" height="2" rx="1" fill="#F1F3F6" />
+  <rect x="8" y="11" width="6" height="2" rx="1" fill="#F1F3F6" />
+  <!-- Diagonal weave thread passing over bottom & top tiers, under middle tier -->
+  <line x1="5" y1="13" x2="7" y2="10" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" />
+  <line x1="9" y1="6" x2="11" y2="3" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" />
+  <path d="M9 3 L12 2.5 L12.5 5.5" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Copper origin anchor -->
+  <circle cx="5" cy="13" r="1.4" fill="#F59E0B" />
+</svg>

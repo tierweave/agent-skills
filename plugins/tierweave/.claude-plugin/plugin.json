@@ -1,0 +1,19 @@
+{
+  "name": "tierweave",
+  "version": "0.9.1",
+  "description": "Trace dependency changes, calculate shared component quantities and check graph imports locally with TierWeave.",
+  "author": {
+    "name": "TierWeave",
+    "url": "https://tierweave.com"
+  },
+  "homepage": "https://tierweave.dev",
+  "repository": "https://github.com/tierweave/agent-skills",
+  "license": "LicenseRef-TierWeave-Evaluation",
+  "keywords": [
+    "dependencies",
+    "cargo",
+    "bill-of-materials",
+    "knowledge-graph",
+    "graph-validation"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bill of Materials"
+  short_description: "Check where a shared part remains in use"
+  default_prompt: "Use $bill-of-materials-analysis to identify assemblies that lose this part after the proposed change."

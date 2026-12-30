@@ -1,0 +1,6 @@
+{
+  "types": {"Company": [], "Factory": ["Company"], "Product": []},
+  "rules": [["Company", "Makes", "Product"]],
+  "nodes": {"mill": "Factory", "paper": "Product"},
+  "edges": [["mill","Makes","paper"], ["paper","Makes","mill"], ["mill","Makes","missing"]]
+}

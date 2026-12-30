@@ -1,0 +1,38 @@
+{
+  "name": "tierweave",
+  "version": "0.9.1",
+  "description": "Trace dependency changes, calculate shared component quantities and check graph imports locally with TierWeave.",
+  "author": {
+    "name": "TierWeave",
+    "url": "https://tierweave.com"
+  },
+  "homepage": "https://tierweave.dev",
+  "repository": "https://github.com/tierweave/agent-skills",
+  "license": "LicenseRef-TierWeave-Evaluation",
+  "keywords": [
+    "dependencies",
+    "cargo",
+    "bill-of-materials",
+    "knowledge-graph",
+    "graph-validation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "TierWeave",
+    "shortDescription": "Check dependency changes",
+    "longDescription": "Compare dependency paths before and after removing a link. Find assemblies that keep a component through another route, calculate part quantities or check graph triples against inherited type rules. For developers and engineers evaluating small graphs locally. Requires Node.js 20 or later. Rust lockfiles also need Python 3.11 or later. Up to 500 nodes and 2,000 links per input. Free for local evaluation and testing only.",
+    "developerName": "TierWeave",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "websiteURL": "https://tierweave.dev",
+    "supportURL": "https://github.com/tierweave/agent-skills/issues",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "brandColor": "#0B0E13",
+    "defaultPrompt": [
+      "Which packages still depend on storage if orders stops using it?",
+      "Which bikes still need a B48 battery after we remove it from the shared kit?",
+      "Check these graph triples for reversed relationships and missing endpoints."
+    ]
+  }
+}
