@@ -1,0 +1,9 @@
+{
+  "name": "tierweave-graph-review",
+  "description": "Review small dependency maps, bills of materials and knowledge graph imports. Prepare TierWeave input and expected results without executing code.",
+  "version": "0.9.1",
+  "author": {"name": "TierWeave", "url": "https://tierweave.com"},
+  "homepage": "https://tierweave.dev",
+  "license": "LicenseRef-TierWeave-Evaluation",
+  "keywords": ["dependencies", "bill-of-materials", "knowledge-graph"]
+}
